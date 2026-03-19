@@ -1,0 +1,43 @@
+settings:
+  # Allow players to vote for themselves
+  allow-self-vote: false
+  # Time in seconds for chat/discussion phase
+  discussion-time: 30
+  # Time in seconds for voting phase
+  voting-time: 60
+  # Kill cooldown in seconds
+  kill-cooldown: 30
+  # Countdown before game starts (seconds)
+  start-countdown: 10
+  # Meeting timer (seconds) before voting starts automatically
+  meeting-timer: 30
+
+messages:
+  prefix: "&8[&cmaazmong&8] "
+  no-permission: "&cYou don't have permission to do that."
+  invalid-args: "&cInvalid usage. Use /mong help for help."
+  map-created: "&aNew among us map created as &e{id}&a, please select the voting arena."
+  userplace-set: "&aSelected UserPlace for &e{number}&a at &b{coords}&a."
+  game-started: "&aGame has started!"
+  game-stopped: "&cGame has been stopped."
+  not-enough-players: "&cNot enough players to start."
+  already-exists: "&cA map/game with that ID already exists."
+  map-not-found: "&cNo map found with that ID."
+  worldedit-no-selection: "&cYou don't have a valid WorldEdit selection. Select a region first."
+  worldedit-missing: "&cWorldEdit is not installed or not available."
+  voting-arena-set: "&aVoting arena has been configured for map &e{id}&a."
+  no-body-nearby: "&cNo dead body found nearby to report."
+  body-already-reported: "&cThis body has already been reported."
+  kill-on-cooldown: "&cKill on cooldown! &e{seconds}s &cremaining."
+  cannot-kill-in-meeting: "&cYou cannot kill during a meeting."
+  cannot-kill-self: "&cYou cannot kill yourself."
+  meeting-started: "&6&lMEETING STARTED"
+  voting-started: "&6&lVOTING STARTED"
+  impostor-wins: "&c&lIMPOSTORS WIN!"
+  crewmate-wins: "&a&lCREWMATES WIN!"
+  ejected: "&e{player} &7was ejected."
+  skipped: "&7No one was ejected (vote skipped)."
+  tied: "&7The vote was tied. No one was ejected."
+  you-are-impostor: "&c&lYOU ARE AN IMPOSTOR"
+  you-are-crewmate: "&a&lYOU ARE A CREWMATE"
+  kill-cooldown-ready: "&aKill cooldown ready!"

@@ -1,0 +1,21 @@
+name: maazmong
+version: 1.0.0
+main: com.hydrenlabs.amongus.MaazMong
+api-version: 1.21
+description: Among Us minigame plugin for Paper/Spigot 1.21+
+authors: [HydrenLabs]
+depend: [WorldEdit]
+
+commands:
+  mong:
+    description: Main maazmong command
+    usage: /mong <subcommand>
+    permission: maazmong.admin
+
+permissions:
+  maazmong.admin:
+    description: Access to all admin mong commands
+    default: op
+  maazmong.play:
+    description: Access to player mong commands
+    default: true
